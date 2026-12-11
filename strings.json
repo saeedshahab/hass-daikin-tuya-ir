@@ -1,0 +1,38 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configure Daikin Tuya IR AC",
+        "description": "Link your TuyaLocal IR blaster entity and optional room sensors.",
+        "data": {
+          "name": "AC Name",
+          "remote_entity": "TuyaLocal IR Blaster Entity",
+          "temperature_sensor": "Room Temperature Sensor (Optional)",
+          "humidity_sensor": "Room Humidity Sensor (Optional)",
+          "head": "Tuya IR Timing Header (Hex)",
+          "device": "TuyaLocal Device Name",
+          "raw_prefix": "Raw Command Prefix"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "This Daikin AC is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Update Daikin Tuya IR Settings",
+        "data": {
+          "name": "AC Name",
+          "remote_entity": "TuyaLocal IR Blaster Entity",
+          "temperature_sensor": "Room Temperature Sensor (Optional)",
+          "humidity_sensor": "Room Humidity Sensor (Optional)",
+          "head": "Tuya IR Timing Header (Hex)",
+          "device": "TuyaLocal Device Name",
+          "raw_prefix": "Raw Command Prefix"
+        }
+      }
+    }
+  }
+}

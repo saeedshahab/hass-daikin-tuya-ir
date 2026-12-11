@@ -1,0 +1,11 @@
+{
+  "domain": "daikin_tuya_ir",
+  "name": "Daikin Tuya IR Climate",
+  "codeowners": ["@saeedshahab"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/saeedshahab/hass-daikin-tuya-ir",
+  "iot_class": "assumed_state",
+  "requirements": [],
+  "version": "2.6.0"
+}
